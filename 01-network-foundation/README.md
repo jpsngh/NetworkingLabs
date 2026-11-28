@@ -8,7 +8,7 @@ Connect two Windows workstations to a managed Cisco switch, share internet throu
 
 ## Existing lab hardware
 - Cisco Catalyst WS-C3560-48TS, IOS 12.2(25)SEB4 IP Base
-- Mac with 1 TB storage (gateway/NAS target)
+- Intel Mac, 32 GB+ RAM, 1 TB storage, macOS Monterey 12.7.6 (gateway/NAS target)
 - Lenovo ThinkPad and Microsoft Surface running Windows 11
 - Wi-Fi upstream; Ethernet connections and console access
 
@@ -51,6 +51,7 @@ This is **not a verified as-built topology**. Port assignments and IP subnets ne
 - Do not assume the switch supports all advanced routing/security protocols.
 
 ## Documentation
+- [Monterey SMB NAS deployment lab](mac-monterey-smb-nas.md)
 - [Verification checklist](verification.md)
 - [Troubleshooting journal](troubleshooting.md)
 - [LinkedIn video script](linkedin-video-script.md)

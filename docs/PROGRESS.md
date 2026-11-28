@@ -9,7 +9,7 @@ Legend: Not started → Learning → Configuring → Troubleshooting → Verifie
 | 01.01 | Inventory Cisco hardware and software | Learning | `show version` supplied; hardware identified; baseline incomplete |
 | 01.02 | Verify physical links, addressing, gateway | Not started | Await `show interfaces status`, `show ip interface brief` |
 | 01.03 | MAC table, ARP, ICMP, packet captures | Not started | Real captures needed |
-| 01.04 | Mac SMB/NAS and Windows client access | Not started | macOS setup/version needed |
+| 01.04 | Mac SMB/NAS and Windows client access | Learning | macOS Monterey 12.7.6, Intel, 32 GB+ confirmed by user; [NAS deployment guide](../01-network-foundation/mac-monterey-smb-nas.md) drafted; preflight and implementation pending |
 | 01.05 | VLAN basics and switch management | Not started | Verify feature/config compatibility |
 | 01.06 | NAS permissions and switch security | Not started | Users and ACL plan |
 | 01.07 | Fault diagnosis and performance tests | Not started | Capture objective evidence |

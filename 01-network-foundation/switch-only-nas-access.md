@@ -1,6 +1,6 @@
 # Lab 01.05 — Restrict SMB to the Cisco Switch LAN
 
-**Status:** Discovery only — no firewall changes applied or verified.
+**Status:** Network connectivity verified by user; PF interface discovery and firewall changes pending.
 
 ## Security objective
 Allow authenticated SMB file sharing to the Mac only from clients on the private downstream Ethernet LAN behind the Cisco Catalyst 3560. Deny SMB access from upstream home Wi-Fi clients.
@@ -9,6 +9,13 @@ The switch alone does not enforce this policy: the Mac has an upstream Wi-Fi int
 
 ## Critical safety constraint
 **Preserve macOS Internet Sharing, NAT, DHCP and current routing.** macOS Internet Sharing uses PF anchors, so never blindly run `pfctl -F all`, disable PF, replace `/etc/pf.conf`, or turn off Internet Sharing.
+
+### Verified connectivity (user-reported, 2026-11-28)
+- Mac downstream IPv4: `192.168.2.1`.
+- Windows Surface Ethernet IPv4: `192.168.2.2`.
+- Surface internet works through the Mac.
+- Cisco switch management IPv4 is not configured and is **not required** for switching between NAS and client.
+- Downstream subnet mask, interface mapping (Ethernet vs `bridge100`), upstream Wi-Fi address, and PF anchor/rule order remain unverified.
 
 ### Discovery (read-only)
 On the Mac:

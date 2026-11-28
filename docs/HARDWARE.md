@@ -23,11 +23,11 @@ Sensitive identifiers (including device serial numbers) deliberately omitted.
 - The 48 copper access ports are 10/100 Mbps. Gigabit uplinks require appropriate SFP media.
 - Not a PoE model.
 - **Do not assume OSPF, BGP, SSH, IPv6 routing or LLDP is supported** without image/feature verification.
-- Mac processor architecture, OS version, gateway configuration, SMB permissions, and available disk capacity are not yet verified.
+- Mac confirmed by user: **Intel processor, 32 GB or more RAM, macOS Monterey 12.7.6**, with 1 TB storage. Exact Mac model, network interfaces, gateway configuration, SMB permissions, and available storage space remain unverified.
 - A Windows laptop has 32+ GB RAM; specific host/edition must be documented before planning virtualization and Active Directory clients.
 
 ## Other equipment (user inventory)
-- Mac with 1 TB storage; intended Wi-Fi gateway and NAS.
+- Mac: Intel, 32 GB+ RAM, 1 TB storage, macOS 12.7.6; intended Wi-Fi gateway and NAS.
 - Lenovo ThinkPad running Windows 11; used for console access.
 - Microsoft Surface running Windows 11; lab workstation.
 - Home Wi-Fi internet.

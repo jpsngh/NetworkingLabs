@@ -1,0 +1,38 @@
+# Secrets and authentication
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*
+secrets*
+*.secret
+# Unreviewed Cisco backups/outputs
+*.running-config.raw
+*.startup-config.raw
+*.pcap
+*.pcapng
+*.cap
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Virtual machines and disk images
+*.vmdk
+*.vdi
+*.qcow2
+*.ova
+*.ovf
+*.iso
+# Log files
+*.log
